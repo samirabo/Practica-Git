@@ -1,0 +1,14 @@
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\bin\Debug\net9.0\PracticaGit_Samira_Abouhssen.exe
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\bin\Debug\net9.0\PracticaGit_Samira_Abouhssen.deps.json
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\bin\Debug\net9.0\PracticaGit_Samira_Abouhssen.runtimeconfig.json
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\bin\Debug\net9.0\PracticaGit_Samira_Abouhssen.dll
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\bin\Debug\net9.0\PracticaGit_Samira_Abouhssen.pdb
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.AssemblyInfoInputs.cache
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.AssemblyInfo.cs
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.csproj.CoreCompileInputs.cache
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.dll
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\refint\PracticaGit_Samira_Abouhssen.dll
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.pdb
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\PracticaGit_Samira_Abouhssen.genruntimeconfig.cache
+C:\Users\SAMIRA\Dam2\SM8\PracticaGit_Samira_Abouhssen\PracticaGit_Samira_Abouhssen\obj\Debug\net9.0\ref\PracticaGit_Samira_Abouhssen.dll
